@@ -37,6 +37,10 @@ type RouteFiles = {
     id: "root";
     page: "/" | "/people" | "/people/:id" | "/planets" | "/*";
   };
+  "routes/redirect.tsx": {
+    id: "routes/redirect";
+    page: "/";
+  };
   "routes/people.tsx": {
     id: "routes/people";
     page: "/people";
@@ -57,6 +61,7 @@ type RouteFiles = {
 
 type RouteModules = {
   "root": typeof import("./app/root.tsx");
+  "routes/redirect": typeof import("./app/routes/redirect.tsx");
   "routes/people": typeof import("./app/routes/people.tsx");
   "routes/people.$id": typeof import("./app/routes/people.$id.tsx");
   "routes/planets": typeof import("./app/routes/planets.tsx");
