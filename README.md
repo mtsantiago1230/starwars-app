@@ -27,3 +27,20 @@ La app permite:
 git clone https://gitlab.com/mtsantiago1230/starwars-app.git
 cd repositorio
 ```
+
+### 1️⃣ Iniciar el repositorio
+
+**Desarrollo:**
+
+```bash
+npm install
+npm run dev
+```
+
+**Producción:**
+
+```bash
+npm install
+npm run build
+npm run start
+```
