@@ -27,3 +27,7 @@ Thumbs.db
 *.log
 *.cache
 dist/
+
+
+.react-router/
+.react-router/types
