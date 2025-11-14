@@ -1,6 +1,6 @@
 # Star Wars App
 
-Aplicación desarrollada con **React**, **React Router v7 (SSR)** y **Vite**, creada como parte de una prueba técnica.
+Aplicación desarrollada con **React**, **React Router v7 (SSR)** y **Vite**, creada como parte de una prueba técnica, Url de la api(https://swapi.dev/documentation).
 
 La app permite:
 
@@ -21,14 +21,14 @@ La app permite:
 
 ## 📦 Instalación y ejecución
 
-### 1️⃣ Clonar el repositorio
+### 1. Clonar el repositorio
 
 ```bash
 git clone https://gitlab.com/mtsantiago1230/starwars-app.git
 cd starwars-app
 ```
 
-### 1️⃣ Iniciar el repositorio
+### 2. Iniciar el repositorio
 
 <!-- **Desarrollo:** -->
 
