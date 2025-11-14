@@ -20,7 +20,7 @@ export default function PlanetsPage() {
         while (nextUrl) {
           const { results, next } = await getPlanets(nextUrl);
 
-          // 🔹 Hacer todas las peticiones de residentes en paralelo
+          // Hacer todas las peticiones de residentes en paralelo
           await Promise.all(
             results.map(async (planet: any) => {
               if (planet.residents.length === 0) {

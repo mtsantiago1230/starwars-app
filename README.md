@@ -37,10 +37,17 @@ npm install
 npm run dev
 ```
 
-<!-- **Producción:**
+**Producción:**
 
 ```bash
 npm install
 npm run build
 npm run start
-``` -->
+```
+
+### 📄 Evidencia Lighthouse
+
+Los resultados de la auditoría se encuentran en:
+
+- `/docs/lighthouse-report.png`
+- Y anexados también en el correo de entrega
