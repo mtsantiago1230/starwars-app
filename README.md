@@ -30,7 +30,7 @@ cd starwars-app
 
 ### 2. Iniciar el repositorio
 
-<!-- **Desarrollo:** -->
+**Desarrollo:**
 
 ```bash
 npm install
