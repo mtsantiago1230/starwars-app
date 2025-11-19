@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useParams } from "react-router";
+import { Link, useParams } from "react-router";
 import { getPersonById } from "../services/swapiService";
 
 export const meta = () => {
@@ -58,9 +58,9 @@ export default function PersonDetail() {
         </li>
       </ul>
 
-      <a href="/people" style={{ display: "inline-block", marginTop: "1rem" }}>
+      <Link to="/people" style={{ display: "inline-block", marginTop: "1rem" }}>
         ← Volver al listado
-      </a>
+      </Link>
     </main>
   );
 }

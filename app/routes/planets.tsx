@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { getPlanets } from "../services/swapiService";
+import { Link } from "react-router";
 
 export const meta = () => {
   return [{ title: "Planetas y sus residentes | Star Wars" }];
@@ -75,9 +76,9 @@ export default function PlanetsPage() {
         {JSON.stringify(planetsData, null, 2)}
       </pre>
 
-      <a href="/people" style={{ display: "inline-block", marginTop: "1rem" }}>
+      <Link to="/people" style={{ display: "inline-block", marginTop: "1rem" }}>
         ← Volver al listado
-      </a>
+      </Link>
     </main>
   );
 }

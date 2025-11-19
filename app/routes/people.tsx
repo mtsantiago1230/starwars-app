@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useSearchParams } from "react-router";
+import { Link, useSearchParams } from "react-router";
 import { getPeople } from "../services/swapiService";
 import Pagination from "~/components/Pagination";
 
@@ -74,13 +74,13 @@ export default function PeoplePage() {
       </p>
 
       <div style={{ marginBottom: "1rem" }}>
-        <a href="/people?ordenar=nombre" style={{ marginRight: "10px" }}>
+        <Link to="/people?ordenar=nombre" style={{ marginRight: "10px" }}>
           Ordenar por nombre
-        </a>
-        <a href="/people?ordenar=peso" style={{ marginRight: "10px" }}>
+        </Link>
+        <Link to="/people?ordenar=peso" style={{ marginRight: "10px" }}>
           Ordenar por peso
-        </a>
-        <a href="/people?ordenar=altura">Ordenar por altura</a>
+        </Link>
+        <Link to="/people?ordenar=altura">Ordenar por altura</Link>
       </div>
 
       <ul>
@@ -89,13 +89,13 @@ export default function PeoplePage() {
           const id = p.url.split("/").filter(Boolean).pop();
 
           return (
-            <li key={p.name}>
-              <a
-                href={`/people/${id}`}
+            <li key={id}>
+              <Link
+                to={`/people/${id}`}
                 style={{ color: "#58a6ff", textDecoration: "none" }}
               >
                 <strong>{p.name}</strong>
-              </a>
+              </Link>
               <span>
                 {" "}
                 — Altura: {p.height} — Peso: {p.mass}

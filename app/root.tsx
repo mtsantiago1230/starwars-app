@@ -1,4 +1,5 @@
 import {
+  Link,
   Links,
   Meta,
   Outlet,
@@ -29,12 +30,12 @@ export function Layout({ children }: { children: React.ReactNode }) {
             </h2>
 
             <div className="flex gap-6 text-gray-300">
-              <a href="/people" className="hover:text-white transition">
+              <Link to="/people" className="hover:text-white transition">
                 Personajes
-              </a>
-              <a href="/planets" className="hover:text-white transition">
+              </Link>
+              <Link to="/planets" className="hover:text-white transition">
                 Planetas
-              </a>
+              </Link>
             </div>
           </div>
         </nav>
